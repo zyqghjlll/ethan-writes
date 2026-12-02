@@ -1,5 +1,7 @@
 # My approach to working with AI has changed again
 
+![An engineer reviews an AI coding agent working on a software package through clear contracts, editable guidance, and separate Git commits with rollback support.](assets/2026-12-02-clear-contracts-reviewable-changes.png)
+
 My approach to working with AI has changed again.
 
 Before AI became part of my workflow, code quality already mattered because software was a team effort. Clear boundaries and readable code helped us understand each other’s intentions and work together with less friction.
